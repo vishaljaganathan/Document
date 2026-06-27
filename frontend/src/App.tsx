@@ -32,7 +32,7 @@ function App() {
             <div className="logo-icon">
               <FileText size={24} />
             </div>
-            <h1>DocuMind <span className="gradient-text">Q&A</span></h1>
+            <h1>Document Intelligence <span className="gradient-text">Q&A</span></h1>
           </div>
           <button
             className="theme-toggle-btn"
@@ -70,7 +70,7 @@ function App() {
       </main>
 
       <footer className="app-footer">
-        <p>© 2026 DocuMind.</p>
+        <p>© 2026 Document Intelligence.</p>
       </footer>
     </div>
   )
