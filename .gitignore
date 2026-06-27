@@ -1,0 +1,34 @@
+# Environments
+.env
+.env.local
+.env.*.local
+
+# Databases
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# Node/Vite build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+.agents/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
